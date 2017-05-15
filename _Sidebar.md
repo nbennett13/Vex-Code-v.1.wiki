@@ -1,14 +1,18 @@
 motor allocations
 
 -drive train
-    --> 2 per side
-    --> 4 TOTAL
+   
+ --> 2 per side
+  
+  --> 4 TOTAL
 
 -elevator
-    -->2 TOTAL
+   
+ -->2 TOTAL
 
 -Intake
-    -->2 TOTAL
+  
+  -->2 TOTAL
 
 TOTAL MOTORS:8
 
