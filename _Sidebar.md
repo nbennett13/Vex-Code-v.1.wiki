@@ -1,9 +1,12 @@
 motor allocations
+
 -drive train
     --> 2 per side
     --> 4 TOTAL
+
 -elevator
     -->2 TOTAL
+
 -Intake
     -->2 TOTAL
 
